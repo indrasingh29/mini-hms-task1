@@ -1,0 +1,9 @@
+{
+  "name": "hms-email-service",
+  "private": true,
+  "devDependencies": {
+    "serverless": "^3.40.0",
+    "serverless-offline": "^13.8.0",
+    "serverless-python-requirements": "^6.1.1"
+  }
+}

@@ -1,0 +1,6 @@
+Django>=5.1,<6.0
+psycopg[binary]>=3.2
+requests>=2.32
+google-api-python-client>=2.150
+google-auth-oauthlib>=1.2
+python-dotenv>=1.0
